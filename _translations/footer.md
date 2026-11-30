@@ -10,7 +10,8 @@ pl:
   nav-monitoring : "Przewodnik"
   nav-development : "FAQs"
   nav-api : "API"
-  nav-declaration : "Polityka prywatności oraz oświadczenie o dostępności"
+  nav-declaration : "oświadczenie o dostępności"
+  nav-policy : "Polityka prywatności"
   nav-reporting-glob-status : "globalnych"
   nav-reporting-nat-status : "krajowych"
   nav-reporting-reg-status : "regionalnych"
@@ -21,6 +22,7 @@ pl:
   nav-reporting-nat-status-title : "Otwórz podstronę ze statusem raportowania wskaźników krajowych"
   contact-text-title: "Wyślij e-mail na SDG@stat.gov.pl"
   declaration-title: "Otwórz podstronę z oświadczeniem w sprawie dostępności"
+  policy-title: "Otwórz podstronę z polityką prywatności"
 en:
   about-heading: "About"
   about-text: "<b>About</b><br />Welcome to the Statistics Poland website dedicated to the 2030 Agenda and Sustainable Development Goals"
@@ -31,7 +33,8 @@ en:
   nav-monitoring : "Guide"
   nav-development : "FAQs"
   nav-api : "API"
-  nav-declaration : "Privacy policy and accessibility statement"
+  nav-declaration : "accessibility statement"
+  nav-policy : "Privacy policy"
   nav-reporting-glob-status : "global"
   nav-reporting-nat-status : "national"
   nav-reporting-reg-status : "regional"
@@ -42,4 +45,5 @@ en:
   nav-reporting-nat-status-title : "Go to national indicators' reporting status subpage"
   contact-text-title: "Send e-mail to SDG@stat.gov.pl"
   declaration-title: "Go to Accessibility declaration"
+  policy-title: "Go to Privacy policy"
 ---

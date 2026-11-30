@@ -36,6 +36,12 @@
       <div class="pl-grid">
         <div class="usa-footer-contact-links usa-width-one-half" style="margin-right: 0px">
             <p> {{ t.about-text }} <br />
+      <a href="{{ site.baseurl }}{{ lang }}/polityka-prywatnosci" title="{{t.policy-title}}">{{ t.nav-policy }}</a>
+      {% if lang contains 'en' %}
+       and
+      {% else %}
+       i
+      {% endif %}
 			<a href="{{ site.baseurl }}{{ lang }}/deklaracja-dostepnosci" title="{{t.declaration-title}}">{{ t.nav-declaration }}</a>
 			</p>
         </div>
