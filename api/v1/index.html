@@ -33,7 +33,7 @@
 
         <!--dyrektywa Content Security Policy -->
 
-        <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: ; connect-src 'self' https://www.google-analytics.com *.google-analytics.com; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com ajax.googleapis.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.js  cdnjs.cloudflare.com cdn.amcharts.com https://www.google-analytics.com/analytics.js https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.js https://maxcdn.bootstrapcdn.com/bootstrap/3.3.4/js/bootstrap.min.js; style-src 'self' 'unsafe-inline' cdnjs.cloudflare.com https://maxcdn.bootstrapcdn.com/bootstrap/3.3.4/css/bootstrap.min.css cdnjs.cloudflare.com; font-src 'self' cdnjs.cloudflare.com/ajax/libs/font-awesome/ https://maxcdn.bootstrapcdn.com/bootstrap/3.3.4/fonts/glyphicons-halflings-regular.eot?#iefix  https://maxcdn.bootstrapcdn.com/bootstrap/3.3.4/fonts/glyphicons-halflings-regular.woff2 https://maxcdn.bootstrapcdn.com/bootstrap/3.3.4/fonts/glyphicons-halflings-regular.woff https://maxcdn.bootstrapcdn.com/bootstrap/3.3.4/fonts/glyphicons-halflings-regular.ttf  https://maxcdn.bootstrapcdn.com/bootstrap/3.3.4/fonts/glyphicons-halflings-regular.svg#glyphicons_halflingsregular;" />
+        <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https://stats.stat.gov.pl/matomo.php data: ; connect-src 'self' https://www.google-analytics.com *.google-analytics.com https://stats.stat.gov.pl/matomo.php; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://stats.stat.gov.pl/matomo.js https://www.googletagmanager.com ajax.googleapis.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.js  cdnjs.cloudflare.com cdn.amcharts.com https://www.google-analytics.com/analytics.js https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.js https://maxcdn.bootstrapcdn.com/bootstrap/3.3.4/js/bootstrap.min.js; style-src 'self' 'unsafe-inline' cdnjs.cloudflare.com https://maxcdn.bootstrapcdn.com/bootstrap/3.3.4/css/bootstrap.min.css cdnjs.cloudflare.com; font-src 'self' cdnjs.cloudflare.com/ajax/libs/font-awesome/ https://maxcdn.bootstrapcdn.com/bootstrap/3.3.4/fonts/glyphicons-halflings-regular.eot?#iefix  https://maxcdn.bootstrapcdn.com/bootstrap/3.3.4/fonts/glyphicons-halflings-regular.woff2 https://maxcdn.bootstrapcdn.com/bootstrap/3.3.4/fonts/glyphicons-halflings-regular.woff https://maxcdn.bootstrapcdn.com/bootstrap/3.3.4/fonts/glyphicons-halflings-regular.ttf  https://maxcdn.bootstrapcdn.com/bootstrap/3.3.4/fonts/glyphicons-halflings-regular.svg#glyphicons_halflingsregular;" />
 
         <link rel="canonical" href="/"><!--[if lt IE 9]>
   <script src="/assets/js/vendor/html5shiv.js"></script>
@@ -51,8 +51,8 @@
         <link rel="stylesheet" href="/assets/css/bootstrap.min.css">
         <link rel="stylesheet" href="/assets/css/chartist.css">
         <link rel="stylesheet" href="/assets/css/chartist-plugin-tooltip.css">
-        <link rel="stylesheet" href="/assets/css/pl_sdg.css?v=2026-11-19-09-22-46-+0100">
-        <link rel="stylesheet" href="/assets/css/custom.css?v=2026-11-19-09-22-46-+0100">
+        <link rel="stylesheet" href="/assets/css/pl_sdg.css?v=2026-12-01-14-49-28-+0100">
+        <link rel="stylesheet" href="/assets/css/custom.css?v=2026-12-01-14-49-28-+0100">
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
         <link rel="stylesheet" href="/assets/css/jquery-ui.css">
 
@@ -4138,7 +4138,9 @@ $.getJSON('https://sdg.gov.pl/api/v1/custodian/cbd.json', function(data) {
       <div class="pl-grid">
         <div class="usa-footer-contact-links usa-width-one-half" style="margin-right: 0px">
             <p> <b>O projekcie</b><br />Witamy na stronie internetowej GUS poświęconej Agendzie 2030 i Celom Zrównoważonego Rozwoju <br />
-			<a href="/deklaracja-dostepnosci" title="Otwórz podstronę z oświadczeniem w sprawie dostępności">Polityka prywatności oraz oświadczenie o dostępności</a>
+      <a href="/polityka-prywatnosci" title="Otwórz podstronę z polityką prywatności">Polityka prywatności</a>
+       | 
+			<a href="/deklaracja-dostepnosci" title="Otwórz podstronę z oświadczeniem w sprawie dostępności">Deklaracja dostępności</a>
 			</p>
         </div>
 		<div style="display: inline-table">
@@ -4157,9 +4159,7 @@ $.getJSON('https://sdg.gov.pl/api/v1/custodian/cbd.json', function(data) {
 		</div>
 		<div style="display: flex;justify-content: center;">
 		
-		<p style="font-family: FiraSans;font-size: 12px;line-height: 1.42857143;text-align:center;">Dane są możliwe do wykorzystywania w oparciu o licencję międzynarodową Creative Commons by 4.0 – Uznanie autorstwa
-    <br />
-    <a href="https://creativecommons.org/licenses/by/4.0/legalcode.pl" target="_blank" title="Otwórz stronę z Licencją międzynarodową Creative Commons 4.0 Uznanie autorstwa">https://creativecommons.org/licenses/by/4.0/legalcode.pl</a></p>
+		<p style="font-family: FiraSans;font-size: 12px;line-height: 1.42857143;text-align:center;">Dane są możliwe do wykorzystywania w oparciu o <a href="https://creativecommons.org/licenses/by/4.0/legalcode.pl" target="_blank" title="Otwórz stronę z Licencją międzynarodową Creative Commons 4.0 Uznanie autorstwa">licencję międzynarodową Creative Commons by 4.0 (CC BY 4.0)</a> – Uznanie autorstwa</p>
 		
 		</div>
       </div>
