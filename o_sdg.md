@@ -217,7 +217,7 @@ permalink: /o_sdg/
   <h4><b>GŁÓWNY URZĄD STATYSTYCZNY</b> (koordynator monitorowania SDG w Polsce)</h4>
 
   <div class="image-wrapper">
-   <a target="_blank" href="https://raportsdg.stat.gov.pl/index.html" alt="Polska na drodze zrównoważonego rozwoju. Raport 2026" title="Zapoznaj się z raportem Polska na drodze zrównoważonego rozwoju. Raport 2026"><img src="{{ site.baseurl }}/assets/img/publikacje/1_b_raport_2025_pl.png" align="center" alt="GUS" border="0"/></a>
+   <a target="_blank" href="https://raportsdg.stat.gov.pl/index.html" alt="Polska na drodze zrównoważonego rozwoju. Raport 2026" title="Zapoznaj się z raportem Polska na drodze zrównoważonego rozwoju. Raport 2026"><img src="{{ site.baseurl }}/assets/img/publikacje/1_b_raport_2026_pl.png" align="center" alt="GUS" border="0"/></a>
   </div>
   <p><b>Rozwój regionalnie zrównoważony. Raport SDG 2026</b></p>
 
@@ -430,7 +430,7 @@ permalink: /o_sdg/
 
   <hr style="margin-top: 0px;">
 
-    <div class="image-wrapper" style="height: 250px;">
+  <div class="image-wrapper" style="height: 250px;">
       <a target="_blank" href="https://s3.amazonaws.com/sustainabledevelopment.report/2026/sustainable-development-report-2026.pdf" alt="Sustainable Development Report" title="Zapoznaj się z publikacją Sustainable Development Report"><img src="{{ site.baseurl }}/assets/img/publikacje/11_sustainablereport_2026.png" align="center" alt="GUS" border="0"/></a>
   </div>
   <p><b>Sustainable Development Report</b></p>
@@ -678,7 +678,7 @@ permalink: /o_sdg/
 
   <hr style="margin-top: 0px;">
 
-    <div class="image-wrapper">
+  <div class="image-wrapper">
       <a target="_blank" href="https://www.oecd.org/cfe/a-territorial-approach-to-the-sustainable-development-goals-e86fa715-en.htm" alt="Zapoznaj się z publikacją A Territorial Approach to the Sustainable Development Goals. Synthesis report" title="A Territorial Approach to the Sustainable Development Goals. Synthesis report"><img src="{{ site.baseurl }}/assets/img/publikacje/16_territorial.png" align="center" alt="GUS" border="0"/></a>
   </div>
   <p><b>A Territorial Approach to the Sustainable Development Goals. Synthesis report</b></p>
@@ -744,12 +744,7 @@ permalink: /o_sdg/
   </div>
 </div>
 
-
-
-
-
-  </div>
-
+</div>
 
   <div role="tabpanel" class="tab-pane" id="gus" style="scroll-margin-top: 500px;">
   <h4><b>SDG4FUN</b></h4>
