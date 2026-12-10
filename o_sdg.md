@@ -221,7 +221,7 @@ permalink: /o_sdg/
   </div>
   <p><b>Rozwój regionalnie zrównoważony. Raport SDG 2026</b></p>
 
-  <pCyfrowe Raporty SDG wydawane przez GUS podsumowują postępy Polski we wdrażaniu celów Agendy 2030. Publikacje ukazują się co roku, od 2020 r., a każda edycja koncentruje się na wybranych zagadnieniach związanych ze zrównoważonym rozwojem.</p>
+  <p>Cyfrowe Raporty SDG wydawane przez GUS podsumowują postępy Polski we wdrażaniu celów Agendy 2030. Publikacje ukazują się co roku, od 2020 r., a każda edycja koncentruje się na wybranych zagadnieniach związanych ze zrównoważonym rozwojem.</p>
 
   <p>Dane dla całego kraju pozwalają dostrzec ogólne kierunki zmian, nie zawsze jednak pokazują, jak bardzo sytuacja może różnić się między województwami. Dlatego Raport SDG 2026 pt. „Rozwój regionalnie zrównoważony”, kontynuując serię „Polska na drodze zrównoważonego rozwoju”, po raz pierwszy tak szeroko przygląda się regionalnemu wymiarowi tych procesów. Raport przedstawia zmiany zachodzące w polskich regionach w trzech wzajemnie powiązanych obszarach: społeczeństwo, gospodarka i środowisko. Omawia najważniejsze zagadnienia związane z celami zrównoważonego rozwoju, a także wyzwania i priorytety poszczególnych regionów.</p>
 
