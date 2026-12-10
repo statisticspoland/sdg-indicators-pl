@@ -217,17 +217,19 @@ permalink: /o_sdg/
   <h4><b>GŁÓWNY URZĄD STATYSTYCZNY</b> (koordynator monitorowania SDG w Polsce)</h4>
 
   <div class="image-wrapper">
-   <a target="_blank" href="https://raportsdg.stat.gov.pl/index.html" alt="Polska na drodze zrównoważonego rozwoju. Raport 2025" title="Zapoznaj się z raportem Polska na drodze zrównoważonego rozwoju. Raport 2025"><img src="{{ site.baseurl }}/assets/img/publikacje/1_b_raport_2025_pl.png" align="center" alt="GUS" border="0"/></a>
+   <a target="_blank" href="https://raportsdg.stat.gov.pl/index.html" alt="Polska na drodze zrównoważonego rozwoju. Raport 2026" title="Zapoznaj się z raportem Polska na drodze zrównoważonego rozwoju. Raport 2026"><img src="{{ site.baseurl }}/assets/img/publikacje/1_b_raport_2025_pl.png" align="center" alt="GUS" border="0"/></a>
   </div>
-  <p><b>Polska na drodze zrównoważonego rozwoju. Raport 2025</b></p>
+  <p><b>Rozwój regionalnie zrównoważony. Raport SDG 2026</b></p>
 
-  <p>Wydawane przez GUS od 2020 r. cyfrowe Raporty SDG podsumowują osiągnięcia Polski we wdrażaniu celów Agendy 2030. Publikacje są opracowywane corocznie, a ich tematyka dotyczy wybranych aspektów zrównoważonego rozwoju.</p>
+  <pCyfrowe Raporty SDG wydawane przez GUS podsumowują postępy Polski we wdrażaniu celów Agendy 2030. Publikacje ukazują się co roku, od 2020 r., a każda edycja koncentruje się na wybranych zagadnieniach związanych ze zrównoważonym rozwojem.</p>
 
-  <p>W najnowszej edycji cyfrowego Raportu SDG pt. „Polska na drodze zrównoważonego rozwoju” podsumowujemy dziesięć lat realizacji Celów Zrównoważonego Rozwoju w Polsce i szukamy odpowiedzi m.in. na takie pytania jak:</p>
-      <p>• czy poprawiła się jakość życia mieszkańców?
-      <br>• jak rozwijała się polska gospodarka?
-      <br>• jakie zmiany zaszły w środowisku naturalnym?
-      <br>• jak na tle Unii Europejskiej wypadają nasze osiągnięcia?</p>
+  <p>Dane dla całego kraju pozwalają dostrzec ogólne kierunki zmian, nie zawsze jednak pokazują, jak bardzo sytuacja może różnić się między województwami. Dlatego Raport SDG 2026 pt. „Rozwój regionalnie zrównoważony”, kontynuując serię „Polska na drodze zrównoważonego rozwoju”, po raz pierwszy tak szeroko przygląda się regionalnemu wymiarowi tych procesów. Raport przedstawia zmiany zachodzące w polskich regionach w trzech wzajemnie powiązanych obszarach: społeczeństwo, gospodarka i środowisko. Omawia najważniejsze zagadnienia związane z celami zrównoważonego rozwoju, a także wyzwania i priorytety poszczególnych regionów.</p>
+
+  <p>Szukamy odpowiedzi m.in. na takie pytania jak:</p>
+      <p>•	Jak zmieniają się warunki życia mieszkańców poszczególnych województw?
+      <br />•	Czy wszystkie regiony rozwijają się gospodarczo w podobnym tempie?
+      <br />•	Jak województwa gospodarują zasobami środowiska?
+      <br />•	Co łączy, a co różni polskie regiony w kontekście realizacji celów zrównoważonego rozwoju?</p>
 
 
 
@@ -240,6 +242,7 @@ permalink: /o_sdg/
 </p>
 <div class="collapse" id="collapseExample1">
   <div class="card card-body">
+  <p style="margin-bottom: 5px;margin-top: 0px;"><a target="_blank" title="Zapoznaj się z raportem Dzieci w kontekście zrównoważonego rozwoju (2025)" href="https://raportsdg.stat.gov.pl/2025/"> Dzieci w kontekście zrównoważonego rozwoju. Raport 2025</a></p>
 	<p style="margin-bottom: 5px;margin-top: 0px;"><a target="_blank" title="Zapoznaj się z raportem Dzieci w kontekście zrównoważonego rozwoju (2024)" href="https://raportsdg.stat.gov.pl/2024/"> Dzieci w kontekście zrównoważonego rozwoju. Raport 2024</a></p>
 	<p style="margin-bottom: 5px;margin-top: 5px;"><a target="_blank" title="Zapoznaj się z raportem Kobiety na drodze zrównoważonego rozwoju (2023)" href="https://raportsdg.stat.gov.pl/2023/"> Kobiety na drodze zrównoważonego rozwoju. Raport 2023</a></p>
 	<p style="margin-bottom: 5px;margin-top: 5px;"><a target="_blank" title="Zapoznaj się z raportem Polska na drodze zrównoważonego rozwoju. Rozwój zrównoważony środowiskowo (2022)" href="https://raportsdg.stat.gov.pl/2022/"> Polska na drodze zrównoważonego rozwoju. Rozwój zrównoważony środowiskowo. Raport 2022</a></p>

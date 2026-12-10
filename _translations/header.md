@@ -19,6 +19,7 @@ pl:
   nav-raport-2023: "Raport SDG. Edycja 2023"
   nav-raport-2024: "Raport SDG. Edycja 2024"
   nav-raport-2025: "Raport SDG. Edycja 2025"
+  nav-raport-2026: "Raport SDG. Edycja 2026"
   disclaimer-staging: "Strona do monitorowania wskaźników SDG w Polsce"
   government-site: "Krajowa Platforma Raportująca - SDG"
   login: "Zaloguj"
@@ -48,6 +49,7 @@ pl:
   nav-raport-title-2023: "Przejdź do raportu SDG w 2023"
   nav-raport-title-2024: "Przejdź do raportu SDG w 2024"
   nav-raport-title-2025: "Przejdź do raportu SDG w 2025"
+  nav-raport-title-2026: "Przejdź do raportu SDG w 2026"
 en:
   site-title: "Polish statistics SDG"
   disclaimer-wip: "This site is a work in progress"
